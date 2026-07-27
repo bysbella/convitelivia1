@@ -1,0 +1,3418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f0e7" />
+  <meta
+    name="description"
+    content="Convite de casamento de Lívia e Matheus — 7 de setembro de 2026."
+  />
+
+  <title>Lívia &amp; Matheus | 07.09.2026</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Manrope:wght@300;400;500;600&amp;display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+:root {
+  --paper: #f6f0e7;
+  --paper-deep: #e9dfd1;
+  --paper-light: #fffaf3;
+  --ink: #171512;
+  --ink-soft: #37322c;
+  --champagne: #b69b74;
+  --champagne-light: #d8c5a8;
+  --line: rgba(23, 21, 18, 0.16);
+  --line-light: rgba(255, 250, 243, 0.2);
+  --white: #fffaf3;
+  --success: #456b54;
+  --danger: #8a403d;
+  --shadow: 0 24px 60px rgba(22, 18, 14, 0.12);
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Manrope", Arial, sans-serif;
+  --shell: min(1120px, calc(100% - 40px));
+  --transition: 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--sans);
+  font-weight: 300;
+  overflow-x: hidden;
+}
+
+body.is-locked {
+  overflow: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+::selection {
+  color: var(--paper-light);
+  background: var(--ink);
+}
+
+.noscript {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1000;
+  padding: 12px 20px;
+  color: var(--white);
+  background: var(--danger);
+  text-align: center;
+}
+
+.section {
+  position: relative;
+  overflow: hidden;
+}
+
+.section--paper {
+  background: var(--paper-light);
+}
+
+.section--ink {
+  color: var(--white);
+  background: var(--ink);
+}
+
+.section-shell {
+  width: var(--shell);
+  margin: 0 auto;
+}
+
+.section-shell--narrow {
+  width: min(760px, calc(100% - 40px));
+}
+
+.eyebrow {
+  margin: 0 0 16px;
+  color: var(--champagne);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.eyebrow--light {
+  color: var(--champagne-light);
+}
+
+.section-number {
+  display: inline-block;
+  margin-bottom: 26px;
+  color: var(--champagne);
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-style: italic;
+}
+
+.section-heading {
+  max-width: 700px;
+  margin: 0 auto 54px;
+  text-align: center;
+}
+
+.section-heading h2,
+.event__heading h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.8rem, 8vw, 5.4rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 0.96;
+}
+
+.section-heading__text {
+  max-width: 590px;
+  margin: 24px auto 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 0 24px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition:
+    transform var(--transition),
+    color var(--transition),
+    background var(--transition),
+    border-color var(--transition),
+    opacity var(--transition);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.52;
+  transform: none;
+}
+
+.button--dark {
+  color: var(--paper-light);
+  background: var(--ink);
+}
+
+.button--dark:hover {
+  background: #2b2722;
+}
+
+.button--light {
+  color: var(--ink);
+  background: var(--paper-light);
+}
+
+.button--light:hover {
+  background: var(--paper-deep);
+}
+
+.button--outline {
+  color: var(--ink);
+  border-color: var(--line);
+  background: transparent;
+}
+
+.button--outline:hover {
+  border-color: var(--ink);
+}
+
+.button--full {
+  width: 100%;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 900ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ABERTURA */
+.opening-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding: 30px;
+  overflow: hidden;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 20% 20%, rgba(182, 155, 116, 0.13), transparent 34%),
+    radial-gradient(circle at 80% 80%, rgba(182, 155, 116, 0.11), transparent 32%),
+    var(--paper);
+  transition:
+    opacity 900ms ease,
+    visibility 900ms ease;
+}
+
+.opening-screen.is-opening {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.opening-screen::before,
+.opening-screen::after {
+  position: absolute;
+  content: "";
+  width: clamp(180px, 35vw, 460px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(182, 155, 116, 0.24);
+  border-radius: 50%;
+}
+
+.opening-screen::before {
+  top: -19%;
+  left: -8%;
+}
+
+.opening-screen::after {
+  right: -9%;
+  bottom: -21%;
+}
+
+.opening-screen__ornament {
+  position: absolute;
+  inset: 20px;
+  border: 1px solid rgba(23, 21, 18, 0.14);
+  pointer-events: none;
+}
+
+.opening-screen__ornament::before,
+.opening-screen__ornament::after {
+  position: absolute;
+  top: 50%;
+  width: 34px;
+  height: 1px;
+  content: "";
+  background: var(--champagne);
+}
+
+.opening-screen__ornament::before {
+  left: -1px;
+}
+
+.opening-screen__ornament::after {
+  right: -1px;
+}
+
+.opening-card {
+  position: relative;
+  z-index: 2;
+  width: min(560px, 100%);
+  text-align: center;
+}
+
+.monogram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 24px 0 8px;
+  font-family: var(--serif);
+  font-size: 1.4rem;
+}
+
+.monogram i {
+  color: var(--champagne);
+  font-size: 0.9rem;
+}
+
+.opening-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(4.2rem, 15vw, 8rem);
+  font-weight: 400;
+  letter-spacing: -0.075em;
+  line-height: 0.72;
+}
+
+.opening-title span {
+  display: block;
+  margin: 24px 0 20px;
+  color: var(--champagne);
+  font-size: 0.26em;
+  font-style: italic;
+  letter-spacing: 0;
+}
+
+.opening-date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 36px 0 28px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+}
+
+.opening-date i {
+  width: 18px;
+  height: 1px;
+  background: var(--champagne);
+}
+
+.opening-button {
+  min-width: 218px;
+}
+
+.opening-button svg {
+  width: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+.opening-screen__hint {
+  position: absolute;
+  bottom: 38px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-family: var(--serif);
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+
+/* CONTROLE DE MÚSICA */
+.music-control {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 450;
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border: 1px solid rgba(23, 21, 18, 0.18);
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--ink);
+  background: rgba(255, 250, 243, 0.92);
+  box-shadow: 0 12px 34px rgba(22, 18, 14, 0.18);
+  backdrop-filter: blur(12px);
+  transition:
+    transform var(--transition),
+    background var(--transition),
+    opacity var(--transition);
+}
+
+.music-control[hidden] {
+  display: none;
+}
+
+.music-control:hover {
+  transform: translateY(-2px);
+  background: var(--paper-light);
+}
+
+.music-control::before {
+  position: absolute;
+  inset: -5px;
+  content: "";
+  border: 1px solid rgba(182, 155, 116, 0.48);
+  border-radius: inherit;
+  opacity: 0;
+  transform: scale(0.88);
+}
+
+.music-control.is-playing::before {
+  animation: music-pulse 2.2s ease-out infinite;
+}
+
+.music-control svg {
+  width: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.music-control__slash {
+  position: absolute;
+  width: 24px;
+  height: 1px;
+  border-radius: 999px;
+  opacity: 0;
+  background: currentColor;
+  transform: rotate(-45deg) scaleX(0.4);
+  transition:
+    opacity var(--transition),
+    transform var(--transition);
+}
+
+.music-control.is-paused .music-control__slash {
+  opacity: 0.72;
+  transform: rotate(-45deg) scaleX(1);
+}
+
+@keyframes music-pulse {
+  0% {
+    opacity: 0.6;
+    transform: scale(0.88);
+  }
+
+  70%,
+  100% {
+    opacity: 0;
+    transform: scale(1.35);
+  }
+}
+
+/* PÉTALAS */
+.petal-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.petal {
+  position: absolute;
+  top: -40px;
+  width: var(--size);
+  height: calc(var(--size) * 0.62);
+  border: 1px solid rgba(108, 87, 61, 0.22);
+  border-radius: 100% 0 100% 0;
+  opacity: var(--opacity);
+  background: rgba(246, 240, 231, 0.58);
+  animation:
+    petal-fall var(--duration) linear var(--delay) infinite,
+    petal-sway calc(var(--duration) * 0.38) ease-in-out var(--delay) infinite alternate;
+}
+
+.petal:nth-child(3n) {
+  background: rgba(182, 155, 116, 0.24);
+}
+
+.petal:nth-child(4n) {
+  border-color: rgba(23, 21, 18, 0.12);
+  background: rgba(23, 21, 18, 0.08);
+}
+
+@keyframes petal-fall {
+  from {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+  }
+
+  to {
+    transform: translate3d(var(--drift), 115vh, 0) rotate(540deg);
+  }
+}
+
+@keyframes petal-sway {
+  from {
+    margin-left: -20px;
+  }
+
+  to {
+    margin-left: 28px;
+  }
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: 110px 20px;
+  color: var(--paper-light);
+  background:
+    linear-gradient(rgba(12, 11, 9, 0.68), rgba(12, 11, 9, 0.74)),
+    url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNTAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxNTAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNTAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ4IiB5PSI0OCIgd2lkdGg9IjExMDQiIGhlaWdodD0iMTQwNCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utb3BhY2l0eT0iMC42IiBzdHJva2Utd2lkdGg9IjIiLz4KPGNpcmNsZSBjeD0iNjAwIiBjeT0iNTY1IiByPSIxNTUiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxwYXRoIGQ9Ik00OTAgNTY1QzQ5MCA1MDQuMjQ5IDUzOS4yNDkgNDU1IDYwMCA0NTVDNjYwLjc1MSA0NTUgNzEwIDUwNC4yNDkgNzEwIDU2NSIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjIiLz4KPHBhdGggZD0iTTM5MCA5ODBDNDMwIDc5MCA3NzAgNzkwIDgxMCA5ODAiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjYwMCIgeT0iMTEyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjUyIj5TVUJTVElUVUEgUEVMQSBGT1RPIDE8L3RleHQ+Cjx0ZXh0IHg9IjYwMCIgeT0iMTE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzZDNUE0NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBsZXR0ZXItc3BhY2luZz0iNSI+TMONVklBICZhbXA7IE1BVEhFVVM8L3RleHQ+Cjwvc3ZnPg==") center / cover no-repeat;
+}
+
+.hero__frame {
+  position: absolute;
+  inset: 24px;
+  border: 1px solid rgba(255, 250, 243, 0.22);
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  width: min(960px, 100%);
+  text-align: center;
+}
+
+.hero__names {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 4vw, 50px);
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(4.8rem, 14vw, 10.5rem);
+  font-weight: 400;
+  letter-spacing: -0.065em;
+  line-height: 0.8;
+}
+
+.hero__names i {
+  color: var(--champagne-light);
+  font-size: 0.24em;
+  font-weight: 400;
+}
+
+.fine-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 52px auto 24px;
+}
+
+.fine-divider span {
+  width: min(120px, 22vw);
+  height: 1px;
+  background: rgba(255, 250, 243, 0.36);
+}
+
+.fine-divider i {
+  color: var(--champagne-light);
+  font-size: 0.7rem;
+}
+
+.hero__date,
+.hero__location {
+  margin: 0;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.hero__location {
+  margin-top: 12px;
+  color: rgba(255, 250, 243, 0.68);
+  font-size: 0.65rem;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(255, 250, 243, 0.62);
+  font-size: 0.58rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transform: translateX(-50%) rotate(90deg);
+  transform-origin: center;
+}
+
+.scroll-indicator i {
+  width: 45px;
+  height: 1px;
+  background: rgba(255, 250, 243, 0.4);
+}
+
+/* VERSÍCULO */
+.verse {
+  padding: 150px 0;
+  text-align: center;
+}
+
+.verse blockquote {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.6rem, 7vw, 5rem);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+}
+
+.verse cite {
+  display: block;
+  margin-top: 30px;
+  color: var(--champagne);
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+/* FOTO EDITORIAL */
+.editorial-photo {
+  padding: 70px 0 150px;
+  background: var(--paper-light);
+}
+
+.photo-composition {
+  position: relative;
+  width: min(860px, 100%);
+  margin: 0 auto;
+}
+
+.photo-card {
+  overflow: hidden;
+  background: var(--paper-deep);
+  box-shadow: var(--shadow);
+}
+
+.photo-card--main {
+  width: 76%;
+  margin-left: auto;
+  aspect-ratio: 4 / 5;
+}
+
+.photo-card img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-composition figcaption {
+  position: absolute;
+  bottom: 10%;
+  left: 0;
+  z-index: 2;
+  width: 46%;
+  padding: 42px;
+  border: 1px solid var(--line);
+  background: rgba(246, 240, 231, 0.92);
+  backdrop-filter: blur(16px);
+}
+
+.photo-composition figcaption span,
+.photo-composition figcaption strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.photo-composition figcaption strong {
+  color: var(--champagne);
+  font-style: italic;
+}
+
+/* EVENTO */
+.event {
+  padding: 145px 0;
+}
+
+.event__heading {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line-light);
+  border-bottom: 1px solid var(--line-light);
+}
+
+.event-card {
+  position: relative;
+  min-height: 260px;
+  padding: 56px 34px;
+  text-align: center;
+}
+
+.event-card + .event-card {
+  border-left: 1px solid var(--line-light);
+}
+
+.event-card__index {
+  position: absolute;
+  top: 20px;
+  left: 22px;
+  color: var(--champagne-light);
+  font-family: var(--serif);
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+.event-card p {
+  margin: 0 0 22px;
+  color: rgba(255, 250, 243, 0.58);
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.event-card strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 3.15rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.event-card small {
+  display: block;
+  margin-top: 16px;
+  color: rgba(255, 250, 243, 0.62);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+}
+
+.address-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 34px;
+  margin-top: 44px;
+  padding: 34px 38px;
+  border: 1px solid var(--line-light);
+}
+
+.address-card span {
+  color: var(--champagne-light);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.address-card p {
+  margin: 12px 0 0;
+  color: rgba(255, 250, 243, 0.7);
+  font-size: 0.82rem;
+  line-height: 1.75;
+}
+
+/* CONTAGEM */
+.countdown {
+  padding: 130px 0;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.countdown-grid div {
+  padding: 34px 10px;
+  text-align: center;
+}
+
+.countdown-grid div + div {
+  border-left: 1px solid var(--line);
+}
+
+.countdown-grid strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 7vw, 5rem);
+  font-weight: 400;
+  line-height: 0.9;
+}
+
+.countdown-grid span {
+  display: block;
+  margin-top: 14px;
+  color: var(--champagne);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* CRONOGRAMA */
+.schedule {
+  padding: 140px 0;
+}
+
+.schedule-line {
+  position: relative;
+  width: min(800px, 100%);
+  margin: 0 auto;
+}
+
+.schedule-line::before {
+  position: absolute;
+  top: 5px;
+  bottom: 5px;
+  left: 128px;
+  width: 1px;
+  content: "";
+  background: var(--line);
+}
+
+.schedule-item {
+  display: grid;
+  grid-template-columns: 100px 26px 1fr;
+  gap: 15px;
+  align-items: start;
+}
+
+.schedule-item + .schedule-item {
+  margin-top: 66px;
+}
+
+.schedule-item time {
+  padding-top: 2px;
+  color: var(--champagne);
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-style: italic;
+  text-align: right;
+}
+
+.schedule-dot {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 11px;
+  height: 11px;
+  margin: 6px auto 0;
+  border: 3px solid var(--paper);
+  border-radius: 50%;
+  outline: 1px solid var(--champagne);
+  background: var(--champagne);
+}
+
+.schedule-item h3 {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.schedule-item p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+  line-height: 1.8;
+}
+
+/* FOTO DIVIDIDA */
+.split-photo {
+  padding: 140px 0;
+}
+
+.split-photo__grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(40px, 8vw, 110px);
+  align-items: center;
+}
+
+.split-photo__copy h2 {
+  margin: 0 0 28px;
+  font-family: var(--serif);
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+}
+
+.split-photo__copy > p:last-child {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.split-photo__image {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 5;
+}
+
+.split-photo__image::before {
+  position: absolute;
+  inset: 18px -18px -18px 18px;
+  content: "";
+  border: 1px solid var(--champagne-light);
+}
+
+.split-photo__image img {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* DETALHES */
+.details {
+  padding: 145px 0;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid var(--line);
+}
+
+.detail-card {
+  min-height: 320px;
+  padding: 48px 38px;
+}
+
+.detail-card + .detail-card {
+  border-left: 1px solid var(--line);
+}
+
+.detail-card > span {
+  display: inline-block;
+  margin-bottom: 50px;
+  color: var(--champagne);
+}
+
+.detail-card h3 {
+  margin: 0 0 20px;
+  font-family: var(--serif);
+  font-size: 1.85rem;
+  font-weight: 500;
+}
+
+.detail-card p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+  line-height: 1.85;
+}
+
+/* PRESENTES */
+.gifts {
+  padding: 145px 0;
+}
+
+.gift-status {
+  min-height: 28px;
+  margin-bottom: 14px;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.gift-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition),
+    opacity var(--transition);
+}
+
+.gift-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+}
+
+.gift-card.is-reserved {
+  opacity: 0.58;
+}
+
+.gift-card__image {
+  position: relative;
+  aspect-ratio: 1 / 0.88;
+  overflow: hidden;
+  background: var(--paper-deep);
+}
+
+.gift-card__image img {
+  height: 100%;
+  object-fit: cover;
+  transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gift-card:hover .gift-card__image img {
+  transform: scale(1.04);
+}
+
+.gift-card__badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  color: var(--paper-light);
+  background: rgba(23, 21, 18, 0.88);
+  font-size: 0.52rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+
+.gift-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 26px 24px 24px;
+}
+
+.gift-card__body h3 {
+  margin: 0 0 22px;
+  font-family: var(--serif);
+  font-size: 1.65rem;
+  font-weight: 500;
+  line-height: 1.02;
+}
+
+
+.gift-card__button {
+  width: 100%;
+  min-height: 46px;
+  margin-top: auto;
+  padding: 0 14px;
+  font-size: 0.6rem;
+}
+
+.gift-card.is-reserved .gift-card__button {
+  color: var(--ink-soft);
+  border-color: var(--line);
+  background: transparent;
+}
+
+/* RSVP */
+.rsvp {
+  padding: 145px 0;
+}
+
+.rsvp__grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: clamp(50px, 9vw, 120px);
+  align-items: start;
+}
+
+.rsvp__copy h2 {
+  margin: 0 0 26px;
+  font-family: var(--serif);
+  font-size: clamp(3.8rem, 8vw, 6.5rem);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 0.84;
+}
+
+.rsvp__copy > p {
+  max-width: 420px;
+  margin: 0;
+  color: rgba(255, 250, 243, 0.64);
+  font-size: 0.86rem;
+  line-height: 1.85;
+}
+
+.rsvp-deadline {
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line-light);
+}
+
+.rsvp-deadline span,
+.rsvp-deadline strong {
+  display: block;
+}
+
+.rsvp-deadline span {
+  color: var(--champagne-light);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.rsvp-deadline strong {
+  margin-top: 10px;
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  font-weight: 400;
+}
+
+.rsvp-form {
+  padding: 42px;
+  color: var(--ink);
+  background: var(--paper-light);
+}
+
+.field + .field {
+  margin-top: 22px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--ink-soft);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.field label span {
+  color: rgba(55, 50, 44, 0.58);
+  font-weight: 400;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  outline: none;
+  color: var(--ink);
+  background: transparent;
+  font-size: 0.88rem;
+  transition: border-color var(--transition);
+}
+
+.field input,
+.field select {
+  height: 48px;
+}
+
+.field textarea {
+  min-height: 96px;
+  padding: 12px 0;
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--champagne);
+}
+
+.field input.is-invalid,
+.field select.is-invalid,
+.field textarea.is-invalid {
+  border-color: var(--danger);
+}
+
+.field-error,
+.field-help {
+  display: block;
+  margin-top: 7px;
+  font-size: 0.66rem;
+  line-height: 1.5;
+}
+
+.field-error {
+  min-height: 0;
+  color: var(--danger);
+}
+
+.field-help {
+  color: rgba(55, 50, 44, 0.58);
+}
+
+.rsvp-form .button {
+  margin-top: 30px;
+}
+
+.form-status {
+  min-height: 24px;
+  margin: 16px 0 0;
+  color: var(--success);
+  font-size: 0.74rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.form-status.is-error {
+  color: var(--danger);
+}
+
+.form-status--dark {
+  color: var(--ink-soft);
+}
+
+/* ENCERRAMENTO */
+.closing {
+  display: grid;
+  min-height: 88svh;
+  place-items: center;
+  color: var(--paper-light);
+}
+
+.closing__photo,
+.closing__overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.closing__photo img {
+   width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.closing__overlay {
+  background:
+    linear-gradient(rgba(12, 11, 9, 0.55), rgba(12, 11, 9, 0.68)),
+    radial-gradient(circle, transparent, rgba(0, 0, 0, 0.28));
+}
+
+.closing__content {
+  position: relative;
+  z-index: 2;
+  width: min(760px, calc(100% - 40px));
+  text-align: center;
+}
+
+.closing__content p {
+  margin: 0 0 24px;
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-style: italic;
+}
+
+.closing__content h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(4.6rem, 13vw, 9.2rem);
+  font-weight: 400;
+  letter-spacing: -0.065em;
+  line-height: 0.85;
+}
+
+.closing__content h2 span {
+  color: var(--champagne-light);
+  font-size: 0.38em;
+  font-style: italic;
+}
+
+.closing__content strong {
+  display: block;
+  margin-top: 34px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.26em;
+}
+
+/* MODAIS */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 800;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 280ms ease,
+    visibility 280ms ease;
+}
+
+.modal.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 9, 8, 0.78);
+  backdrop-filter: blur(8px);
+}
+
+.modal__dialog {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  width: min(920px, 100%);
+  max-height: calc(100svh - 40px);
+  overflow: auto;
+  background: var(--paper-light);
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.3);
+  transform: translateY(18px) scale(0.98);
+  transition: transform var(--transition);
+}
+
+.modal.is-open .modal__dialog {
+  transform: translateY(0) scale(1);
+}
+
+.modal__dialog--compact {
+  display: block;
+  width: min(560px, 100%);
+}
+
+.modal__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 4;
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--paper-light);
+  background: rgba(23, 21, 18, 0.86);
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.modal__gift-image {
+  min-height: 520px;
+  background: var(--paper-deep);
+}
+
+.modal__gift-image img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal__content {
+  padding: 64px 48px 48px;
+}
+
+.modal__content h2 {
+  margin: 0 0 20px;
+  font-family: var(--serif);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.modal__content > p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+  line-height: 1.85;
+}
+
+.modal__content--center {
+  padding: 54px 48px 48px;
+  text-align: center;
+}
+
+.modal__content--center form {
+  margin-top: 32px;
+  text-align: left;
+}
+
+.modal__actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 34px;
+}
+
+.confirmation-icon {
+  display: grid;
+  width: 62px;
+  height: 62px;
+  place-items: center;
+  margin: 44px auto 0;
+  border: 1px solid var(--champagne);
+  border-radius: 50%;
+  color: var(--champagne);
+}
+
+.confirm-check {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 26px 0 0;
+  color: var(--ink-soft);
+  cursor: pointer;
+  font-size: 0.74rem;
+  line-height: 1.6;
+}
+
+.confirm-check input {
+  width: 16px;
+  height: 16px;
+  margin: 3px 0 0;
+  accent-color: var(--ink);
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .event-grid,
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .event-card + .event-card,
+  .detail-card + .detail-card {
+    border-top: 1px solid var(--line-light);
+    border-left: 0;
+  }
+
+  .detail-card + .detail-card {
+    border-top-color: var(--line);
+  }
+
+  .event-card {
+    min-height: 220px;
+  }
+
+  .gift-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rsvp__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rsvp__copy {
+    max-width: 640px;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --shell: min(1120px, calc(100% - 28px));
+  }
+
+  .opening-screen {
+    padding: 22px;
+  }
+
+
+  .music-control {
+    right: 14px;
+    bottom: 14px;
+    width: 46px;
+    height: 46px;
+  }
+
+
+  .opening-screen__ornament {
+    inset: 12px;
+  }
+
+  .opening-title {
+    font-size: clamp(4rem, 20vw, 6.2rem);
+  }
+
+  .hero {
+    padding-inline: 14px;
+  }
+
+  .hero__frame {
+    inset: 12px;
+  }
+
+  .hero__names {
+    flex-direction: column;
+    gap: 8px;
+    font-size: clamp(4.5rem, 22vw, 7rem);
+  }
+
+  .hero__names i {
+    font-size: 0.24em;
+  }
+
+  .verse {
+    padding: 110px 0;
+  }
+
+  .editorial-photo {
+    padding-bottom: 110px;
+  }
+
+  .photo-card--main {
+    width: 92%;
+  }
+
+  .photo-composition figcaption {
+    position: relative;
+    bottom: auto;
+    width: 80%;
+    margin: -55px 0 0;
+    padding: 28px;
+  }
+
+  .event,
+  .countdown,
+  .schedule,
+  .split-photo,
+  .details,
+  .gifts,
+  .rsvp {
+    padding: 105px 0;
+  }
+
+  .address-card {
+    align-items: stretch;
+    flex-direction: column;
+    padding: 30px 26px;
+  }
+
+  .countdown-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .countdown-grid div:nth-child(3) {
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .countdown-grid div:nth-child(4) {
+    border-top: 1px solid var(--line);
+  }
+
+  .schedule-line::before {
+    left: 83px;
+  }
+
+  .schedule-item {
+    grid-template-columns: 64px 18px 1fr;
+    gap: 10px;
+  }
+
+  .schedule-item time {
+    font-size: 1.18rem;
+  }
+
+  .schedule-dot {
+    width: 9px;
+    height: 9px;
+  }
+
+  .schedule-item h3 {
+    font-size: 1.6rem;
+  }
+
+  .split-photo__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .split-photo__copy {
+    order: 2;
+  }
+
+  .split-photo__image {
+    order: 1;
+    width: calc(100% - 18px);
+  }
+
+  .detail-card {
+    min-height: auto;
+    padding: 40px 28px;
+  }
+
+  .detail-card > span {
+    margin-bottom: 28px;
+  }
+
+  .gift-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .gift-card__body {
+    padding: 18px 14px 14px;
+  }
+
+  .gift-card__body h3 {
+    font-size: 1.25rem;
+  }
+
+
+  .gift-card__badge {
+    top: 8px;
+    right: 8px;
+    padding: 6px 8px;
+    font-size: 0.46rem;
+  }
+
+  .gift-card__button {
+    min-height: 40px;
+    padding: 0 8px;
+    font-size: 0.51rem;
+    letter-spacing: 0.08em;
+  }
+
+  .rsvp-form {
+    padding: 32px 22px;
+  }
+
+  .modal {
+    padding: 10px;
+  }
+
+  .modal__dialog {
+    display: block;
+    max-height: calc(100svh - 20px);
+  }
+
+  .modal__gift-image {
+    min-height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .modal__content,
+  .modal__content--center {
+    padding: 36px 22px 28px;
+  }
+
+  .modal__content h2 {
+    font-size: 2.5rem;
+  }
+
+  .closing__content p {
+    font-size: 1.15rem;
+  }
+
+  .closing__content h2 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: clamp(4rem, 22vw, 6.2rem);
+  }
+}
+
+@media (max-width: 380px) {
+  .gift-grid {
+    gap: 7px;
+  }
+
+  .gift-card__body {
+    padding: 15px 11px 12px;
+  }
+
+  .gift-card__body h3 {
+    font-size: 1.08rem;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .petal-layer {
+    display: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+  </style>
+</head>
+
+<body class="is-locked">
+  <noscript>
+    <div class="noscript">
+      Este convite precisa do JavaScript ativado para exibir as interações.
+    </div>
+  </noscript>
+
+  <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+  <!-- MÚSICA DO CONVITE -->
+  <audio id="backgroundMusic" preload="auto" loop></audio>
+
+  <button
+    class="music-control is-paused"
+    id="musicControl"
+    type="button"
+    aria-label="Pausar música"
+    title="Pausar música"
+    hidden
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 18V6l10-2v12" />
+      <circle cx="6.5" cy="18" r="2.5" />
+      <circle cx="16.5" cy="16" r="2.5" />
+    </svg>
+    <span class="music-control__slash" aria-hidden="true"></span>
+  </button>
+
+
+  <!-- TELA DE ABERTURA -->
+  <section class="opening-screen" id="openingScreen" aria-label="Abrir convite">
+    <div class="opening-screen__ornament" aria-hidden="true"></div>
+
+    <div class="opening-card">
+      <p class="eyebrow">Temos a alegria de convidar você</p>
+
+      <div class="monogram" aria-hidden="true">
+        <span>L</span>
+        <i>&amp;</i>
+        <span>M</span>
+      </div>
+
+      <h1 class="opening-title">
+        Lívia
+        <span>&amp;</span>
+        Matheus
+      </h1>
+
+      <div class="opening-date">
+        <span>07</span>
+        <i></i>
+        <span>09</span>
+        <i></i>
+        <span>2026</span>
+      </div>
+
+      <button class="button button--dark opening-button" id="openInvitation" type="button">
+        <span>Abrir convite</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </button>
+    </div>
+
+    <p class="opening-screen__hint">Uma celebração de amor e propósito</p>
+  </section>
+
+  <!-- CONVITE -->
+  <main id="invitation" aria-hidden="true">
+    <!-- HERO -->
+    <section class="hero section">
+      <div class="hero__frame" aria-hidden="true"></div>
+
+      <div class="hero__content reveal">
+        <p class="eyebrow">Com a bênção de Deus e de nossas famílias</p>
+
+        <h2 class="hero__names">
+          <span>Lívia</span>
+          <i>&amp;</i>
+          <span>Matheus</span>
+        </h2>
+
+        <div class="fine-divider" aria-hidden="true">
+          <span></span>
+          <i>✦</i>
+          <span></span>
+        </div>
+
+        <p class="hero__date">07 de setembro de 2026 · 10h</p>
+        <p class="hero__location">Casa Helenya · São Paulo</p>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Descubra</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- VERSÍCULO -->
+    <section class="verse section section--paper">
+      <div class="section-shell section-shell--narrow reveal">
+        <span class="section-number">I</span>
+
+        <blockquote>
+          “Eis que o Senhor está entre mim e ti eternamente.”
+        </blockquote>
+
+        <cite>1 Samuel 20:23</cite>
+      </div>
+    </section>
+
+    <!-- FOTO 1 -->
+    <section class="editorial-photo section">
+      <div class="section-shell">
+        <figure class="photo-composition reveal">
+          <div class="photo-card photo-card--main">
+            <img
+              id="photoOne"
+              src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNTAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxNTAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNTAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ4IiB5PSI0OCIgd2lkdGg9IjExMDQiIGhlaWdodD0iMTQwNCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utb3BhY2l0eT0iMC42IiBzdHJva2Utd2lkdGg9IjIiLz4KPGNpcmNsZSBjeD0iNjAwIiBjeT0iNTY1IiByPSIxNTUiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxwYXRoIGQ9Ik00OTAgNTY1QzQ5MCA1MDQuMjQ5IDUzOS4yNDkgNDU1IDYwMCA0NTVDNjYwLjc1MSA0NTUgNzEwIDUwNC4yNDkgNzEwIDU2NSIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjIiLz4KPHBhdGggZD0iTTM5MCA5ODBDNDMwIDc5MCA3NzAgNzkwIDgxMCA5ODAiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjYwMCIgeT0iMTEyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjUyIj5TVUJTVElUVUEgUEVMQSBGT1RPIDE8L3RleHQ+Cjx0ZXh0IHg9IjYwMCIgeT0iMTE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzZDNUE0NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBsZXR0ZXItc3BhY2luZz0iNSI+TMONVklBICZhbXA7IE1BVEhFVVM8L3RleHQ+Cjwvc3ZnPg=="
+              alt="Foto de Lívia e Matheus"
+              loading="lazy"
+            />
+          </div>
+
+          <figcaption>
+            <span>Dois caminhos</span>
+            <strong>uma só história</strong>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- DATA / LOCAL -->
+    <section class="event section section--ink">
+      <div class="section-shell">
+        <div class="event__heading reveal">
+          <p class="eyebrow eyebrow--light">Reserve esta data</p>
+          <h2>Nosso grande dia</h2>
+        </div>
+
+        <div class="event-grid">
+          <article class="event-card reveal">
+            <span class="event-card__index">01</span>
+            <p>Segunda-feira</p>
+            <strong>07 de setembro</strong>
+            <small>2026</small>
+          </article>
+
+          <article class="event-card reveal">
+            <span class="event-card__index">02</span>
+            <p>Início da cerimônia</p>
+            <strong>10h</strong>
+            <small>Recepção a partir das 9h45</small>
+          </article>
+
+          <article class="event-card reveal">
+            <span class="event-card__index">03</span>
+            <p>Local</p>
+            <strong>Casa Helenya</strong>
+            <small>Vila Prudente · São Paulo</small>
+          </article>
+        </div>
+
+        <div class="address-card reveal">
+          <div>
+            <span>Como chegar</span>
+            <p>
+              Av. Paes de Barros, 3670<br />
+              Vila Prudente, São Paulo – SP<br />
+              CEP 03149-000
+            </p>
+          </div>
+
+          <a
+            class="button button--light"
+            href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Paes%20de%20Barros%2C%203670%20-%20Vila%20Prudente%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2003149-000"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Abrir no mapa
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTAGEM REGRESSIVA -->
+    <section class="countdown section section--paper">
+      <div class="section-shell section-shell--narrow">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contando os dias</p>
+          <h2>Para o nosso sim</h2>
+        </div>
+
+        <div class="countdown-grid reveal" id="countdown" aria-live="polite">
+          <div><strong id="days">000</strong><span>dias</span></div>
+          <div><strong id="hours">00</strong><span>horas</span></div>
+          <div><strong id="minutes">00</strong><span>minutos</span></div>
+          <div><strong id="seconds">00</strong><span>segundos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRONOGRAMA -->
+    <section class="schedule section">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Para tornar tudo ainda mais especial</p>
+          <h2>Momentos do dia</h2>
+        </div>
+
+        <div class="schedule-line">
+          <article class="schedule-item reveal">
+            <time datetime="2026-09-07T09:45:00-03:00">09h45</time>
+            <span class="schedule-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Recepção dos convidados</h3>
+              <p>Chegue com tranquilidade para compartilhar cada instante conosco.</p>
+            </div>
+          </article>
+
+          <article class="schedule-item reveal">
+            <time datetime="2026-09-07T10:00:00-03:00">10h00</time>
+            <span class="schedule-dot" aria-hidden="true"></span>
+            <div>
+              <h3>Início da cerimônia</h3>
+              <p>O momento em que, diante de Deus e de quem amamos, diremos o nosso sim.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOTO 2 -->
+    <section class="split-photo section section--paper">
+      <div class="section-shell split-photo__grid">
+        <div class="split-photo__copy reveal">
+          <span class="section-number">II</span>
+          <p class="eyebrow">Uma promessa para a vida inteira</p>
+          <h2>Nosso amor encontrou um lar.</h2>
+          <p>
+            Depois de tantos sonhos compartilhados, chegou o dia de celebrar a escolha
+            que fazemos todos os dias: caminhar lado a lado, com fé, carinho e propósito.
+          </p>
+        </div>
+
+        <figure class="split-photo__image reveal">
+          <img
+            id="photoTwo"
+            src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNTAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxNTAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNTAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ4IiB5PSI0OCIgd2lkdGg9IjExMDQiIGhlaWdodD0iMTQwNCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utb3BhY2l0eT0iMC42IiBzdHJva2Utd2lkdGg9IjIiLz4KPGNpcmNsZSBjeD0iNjAwIiBjeT0iNTY1IiByPSIxNTUiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxwYXRoIGQ9Ik00OTAgNTY1QzQ5MCA1MDQuMjQ5IDUzOS4yNDkgNDU1IDYwMCA0NTVDNjYwLjc1MSA0NTUgNzEwIDUwNC4yNDkgNzEwIDU2NSIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjIiLz4KPHBhdGggZD0iTTM5MCA5ODBDNDMwIDc5MCA3NzAgNzkwIDgxMCA5ODAiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjYwMCIgeT0iMTEyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjUyIj5TVUJTVElUVUEgUEVMQSBGT1RPIDI8L3RleHQ+Cjx0ZXh0IHg9IjYwMCIgeT0iMTE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzZDNUE0NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBsZXR0ZXItc3BhY2luZz0iNSI+TMONVklBICZhbXA7IE1BVEhFVVM8L3RleHQ+Cjwvc3ZnPg=="
+            alt="Foto de Lívia e Matheus"
+            loading="lazy"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <!-- DETALHES IMPORTANTES -->
+    <section class="details section">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Com carinho, preparamos</p>
+          <h2>Alguns detalhes importantes</h2>
+        </div>
+
+        <div class="details-grid">
+          <article class="detail-card reveal">
+            <span>✦</span>
+            <h3>Paleta dos convidados</h3>
+            <p>
+              Pedimos gentilmente que não use vestimentas na cor
+              <strong>azul-marinho</strong>.
+            </p>
+          </article>
+
+          <article class="detail-card reveal">
+            <span>✦</span>
+            <h3>Viva este instante</h3>
+            <p>
+              Durante a entrada e os votos, mantenha o celular no silencioso e
+              compartilhe esse momento por inteiro conosco.
+            </p>
+          </article>
+
+          <article class="detail-card reveal">
+            <span>✦</span>
+            <h3>O melhor presente</h3>
+            <p>
+              Sua presença é o presente mais importante para nós e tornará esta
+              celebração ainda mais inesquecível.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LISTA DE PRESENTES -->
+    <section class="gifts section section--paper" id="presentes">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Com amor, para o nosso novo lar</p>
+          <h2>Lista de presentes</h2>
+          <p class="section-heading__text">
+            Se desejar nos presentear, preparamos algumas sugestões para o nosso
+            novo lar. Fique à vontade para escolher o que fizer sentido para você
+            — sua presença já é o nosso maior presente.
+          </p>
+        </div>
+
+        <div class="gift-status" id="giftStatus" role="status" aria-live="polite"></div>
+
+        <div class="gift-grid" id="giftGrid">
+          <!-- Os cards são carregados pelo JavaScript. -->
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp section section--ink" id="confirmar-presenca">
+      <div class="section-shell rsvp__grid">
+        <div class="rsvp__copy reveal">
+          <p class="eyebrow eyebrow--light">Esperamos celebrar com você</p>
+          <h2>Confirme sua presença</h2>
+          <p>
+            Para nos ajudar com todos os preparativos, escreva o nome de todas as
+            pessoas que irão comparecer e envie a confirmação pelo WhatsApp.
+          </p>
+
+          <div class="rsvp-deadline">
+            <span>Confirmações até</span>
+            <strong id="rsvpDeadlineText">data a confirmar</strong>
+          </div>
+        </div>
+
+        <form class="rsvp-form reveal" id="rsvpForm" novalidate>
+          <div class="field">
+            <label for="guestName">Nome de quem irá comparecer</label>
+            <textarea
+              id="guestName"
+              name="name"
+              rows="3"
+              placeholder="Ex.: Ana Souza, João Souza e Pedro Souza"
+              required
+            ></textarea>
+            <small class="field-help">
+              Escreva o nome de todas as pessoas que irão com você.
+            </small>
+            <small class="field-error"></small>
+          </div>
+
+          <div class="field">
+            <label for="guestMessage">Mensagem aos noivos <span>(opcional)</span></label>
+            <textarea
+              id="guestMessage"
+              name="message"
+              rows="4"
+              placeholder="Escreva uma mensagem especial"
+            ></textarea>
+          </div>
+
+          <button class="button button--light button--full" type="submit">
+            Confirmar pelo WhatsApp
+          </button>
+
+          <p class="form-status" id="rsvpStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOTO 3 / ENCERRAMENTO -->
+    <section class="closing section">
+      <div class="closing__photo">
+        <img
+          id="photoThree"
+          src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNTAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxNTAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxNTAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ4IiB5PSI0OCIgd2lkdGg9IjExMDQiIGhlaWdodD0iMTQwNCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utb3BhY2l0eT0iMC42IiBzdHJva2Utd2lkdGg9IjIiLz4KPGNpcmNsZSBjeD0iNjAwIiBjeT0iNTY1IiByPSIxNTUiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIyIi8+CjxwYXRoIGQ9Ik00OTAgNTY1QzQ5MCA1MDQuMjQ5IDUzOS4yNDkgNDU1IDYwMCA0NTVDNjYwLjc1MSA0NTUgNzEwIDUwNC4yNDkgNzEwIDU2NSIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjIiLz4KPHBhdGggZD0iTTM5MCA5ODBDNDMwIDc5MCA3NzAgNzkwIDgxMCA5ODAiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjYwMCIgeT0iMTEyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjUyIj5TVUJTVElUVUEgUEVMQSBGT1RPIDM8L3RleHQ+Cjx0ZXh0IHg9IjYwMCIgeT0iMTE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzZDNUE0NSIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBsZXR0ZXItc3BhY2luZz0iNSI+TMONVklBICZhbXA7IE1BVEhFVVM8L3RleHQ+Cjwvc3ZnPg=="
+          alt="Foto de Lívia e Matheus"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="closing__overlay" aria-hidden="true"></div>
+
+      <div class="closing__content reveal">
+        <p>Será uma alegria viver esse dia ao seu lado.</p>
+        <h2>Lívia <span>&amp;</span> Matheus</h2>
+        <strong>07 · 09 · 2026</strong>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL DE PRESENTE -->
+  <div class="modal" id="giftModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" data-close-modal></div>
+
+    <div class="modal__dialog" role="document">
+      <button class="modal__close" type="button" aria-label="Fechar" data-close-modal>
+        ×
+      </button>
+
+      <div class="modal__gift-image">
+        <img id="modalGiftImage" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg==" alt="" />
+      </div>
+
+      <div class="modal__content">
+        <p class="eyebrow">Lista de presentes</p>
+        <h2 id="modalGiftName">Presente</h2>
+
+        <div class="modal__actions">
+          <a
+            id="modalPurchaseLink"
+            class="button button--outline"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver produto e valor
+          </a>
+
+          <button class="button button--dark" id="chooseGiftButton" type="button">
+            Escolher este presente
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL DE CONFIRMAÇÃO DO PRESENTE -->
+  <div
+    class="modal"
+    id="giftConfirmModal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="modal__backdrop" data-close-confirm-modal></div>
+
+    <div class="modal__dialog modal__dialog--compact" role="document">
+      <button
+        class="modal__close"
+        type="button"
+        aria-label="Fechar"
+        data-close-confirm-modal
+      >
+        ×
+      </button>
+
+      <div class="confirmation-icon" aria-hidden="true">✦</div>
+
+      <div class="modal__content modal__content--center">
+        <p class="eyebrow">Uma última confirmação</p>
+        <h2>Deseja reservar este presente?</h2>
+        <p>
+          Após confirmar, o item ficará reservado em seu nome e não poderá ser
+          trocado ou cancelado pelo convite.
+        </p>
+
+        <form id="giftReservationForm" novalidate>
+          <div class="field">
+            <label for="giftGuestName">Seu nome completo</label>
+            <input
+              id="giftGuestName"
+              name="name"
+              type="text"
+              autocomplete="name"
+              placeholder="Digite seu nome"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="giftGuestPhone">Seu WhatsApp</label>
+            <input
+              id="giftGuestPhone"
+              name="phone"
+              type="tel"
+              inputmode="tel"
+              autocomplete="tel"
+              placeholder="(00) 00000-0000"
+              required
+            />
+          </div>
+
+          <label class="confirm-check">
+            <input id="giftAgreement" type="checkbox" required />
+            <span>
+              Entendi que, após a confirmação, não será possível alterar esta escolha.
+            </span>
+          </label>
+
+          <button class="button button--dark button--full" type="submit">
+            Confirmar e reservar
+          </button>
+
+          <p
+            class="form-status form-status--dark"
+            id="giftReservationStatus"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPT PRINCIPAL INSERIDO ABAIXO -->
+  <script>
+/**
+ * ==========================================================
+ * GUIA RÁPIDO — O QUE VOCÊ VAI EDITAR
+ * ==========================================================
+ * 1. Procure por: const CONFIG
+ * 2. Altere rsvpDeadline e rsvpWhatsapp quando receber os dados.
+ * 3. Cole as três fotos em CONFIG.photos.
+ * 4. Cole a URL do Apps Script em CONFIG.apiUrl quando ativarmos a planilha.
+ * 5. Os presentes reais serão adicionados na Planilha Google.
+ *
+ * Todo o visual, HTML e JavaScript deste convite estão neste único arquivo.
+ */
+
+/**
+ * CONVITE LÍVIA & MATHEUS
+ * ---------------------------------------------
+ * Os dados que você mais vai alterar estão no objeto CONFIG logo abaixo.
+ */
+
+const CONFIG = {
+  weddingDate: "2026-09-07T10:00:00-03:00",
+
+  // Quando Lívia e Matheus decidirem a data limite, coloque assim: "10/08/2026".
+  rsvpDeadline: "Data a confirmar",
+
+  /**
+   * WHATSAPP PARA CONFIRMAÇÃO DE PRESENÇA
+   * Coloque somente números, com 55 + DDD + telefone.
+   * Exemplo: 5511999999999
+   */
+  rsvpWhatsapp: "11971725715",
+
+  /**
+   * MÚSICA DO CONVITE
+   * Coloque aqui o nome do arquivo MP3 que estiver ao lado deste HTML,
+   * por exemplo: "musica.mp3"
+   *
+   * Também pode ser um link direto público terminado em .mp3 ou uma música em Base64.
+   * Links do YouTube e do Spotify não funcionam no elemento de áudio.
+   */
+  musicUrl: "Frankie Valli - Can't Take My Eyes Off You (Official Audio) - RHINO (youtube).mp3",
+  musicVolume: 0.45,
+
+  /**
+   * Depois de publicar o código do Apps Script que está no final deste mesmo HTML,
+   * cole aqui a URL terminada em /exec.
+   * Enquanto estiver vazio, o convite funciona em MODO DE DEMONSTRAÇÃO.
+   */
+  apiUrl: "",
+
+  /**
+   * FOTOS DO CASAL
+   * Cole entre as aspas:
+   * - um link público da imagem; ou
+   * - uma imagem em Base64 (data:image/...).
+   * Não é necessário criar pasta de imagens.
+   */
+  photos: {
+    one: "foto-1.jpeg",
+    two: "foto-2.jpeg",
+    three: "foto-3.jpeg",
+  },
+
+  /**
+   * PRESENTES DE DEMONSTRAÇÃO
+   * Eles aparecem quando apiUrl estiver vazio.
+   * Quando o Google Planilhas estiver conectado, os dados virão da planilha.
+   */
+  demoGifts: [
+    {
+      id: "presente-001",
+      name: "Jogo de panelas",
+      description: "Um conjunto especial para acompanhar nossas primeiras receitas no novo lar.",
+      imageUrl: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg==",
+      purchaseUrl: "https://exemplo.com/produto-1",
+      status: "available",
+    },
+    {
+      id: "presente-002",
+      name: "Jogo de cama",
+      description: "Conforto e carinho para deixar nosso cantinho ainda mais acolhedor.",
+      imageUrl: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg==",
+      purchaseUrl: "https://exemplo.com/produto-2",
+      status: "available",
+    },
+    {
+      id: "presente-003",
+      name: "Faqueiro",
+      description: "Para compartilhar refeições e celebrar muitos momentos à mesa.",
+      imageUrl: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg==",
+      purchaseUrl: "https://exemplo.com/produto-3",
+      status: "available",
+    },
+    {
+      id: "presente-004",
+      name: "Jogo de toalhas",
+      description: "Um detalhe delicado e útil para a rotina do nosso novo lar.",
+      imageUrl: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg==",
+      purchaseUrl: "https://exemplo.com/produto-4",
+      status: "available",
+    },
+    {
+      id: "presente-005",
+      name: "Aparelho de jantar",
+      description: "Para receber com carinho as pessoas especiais que farão parte da nossa história.",
+      imageUrl: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg==",
+      purchaseUrl: "https://exemplo.com/produto-5",
+      status: "reserved",
+    },
+    {
+      id: "presente-006",
+      name: "Kit de utensílios",
+      description: "Praticidade e beleza para os pequenos momentos do dia a dia.",
+      imageUrl: "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg==",
+      purchaseUrl: "https://exemplo.com/produto-6",
+      status: "available",
+    },
+  ],
+};
+
+const state = {
+  gifts: [],
+  selectedGift: null,
+  isSubmitting: false,
+};
+
+/**
+ * Busca um elemento obrigatório do convite.
+ * @param {string} id
+ * @returns {HTMLElement}
+ */
+function getRequiredElement(id) {
+  const element = document.getElementById(id);
+
+  if (!element) {
+    throw new Error(`Elemento obrigatório não encontrado: #${id}`);
+  }
+
+  return element;
+}
+
+const elements = {
+  body: document.body,
+  openingScreen: getRequiredElement("openingScreen"),
+  openInvitation: /** @type {HTMLButtonElement} */ (getRequiredElement("openInvitation")),
+  invitation: getRequiredElement("invitation"),
+  hero: /** @type {HTMLElement} */ (document.querySelector(".hero")),
+  petalLayer: getRequiredElement("petalLayer"),
+
+  backgroundMusic: /** @type {HTMLAudioElement} */ (getRequiredElement("backgroundMusic")),
+  musicControl: /** @type {HTMLButtonElement} */ (getRequiredElement("musicControl")),
+
+  days: getRequiredElement("days"),
+  hours: getRequiredElement("hours"),
+  minutes: getRequiredElement("minutes"),
+  seconds: getRequiredElement("seconds"),
+
+  giftGrid: getRequiredElement("giftGrid"),
+  giftStatus: getRequiredElement("giftStatus"),
+  giftModal: getRequiredElement("giftModal"),
+  giftConfirmModal: getRequiredElement("giftConfirmModal"),
+  modalGiftImage: /** @type {HTMLImageElement} */ (getRequiredElement("modalGiftImage")),
+  modalGiftName: getRequiredElement("modalGiftName"),
+  modalPurchaseLink: /** @type {HTMLAnchorElement} */ (getRequiredElement("modalPurchaseLink")),
+  chooseGiftButton: /** @type {HTMLButtonElement} */ (getRequiredElement("chooseGiftButton")),
+  giftReservationForm: /** @type {HTMLFormElement} */ (getRequiredElement("giftReservationForm")),
+  giftGuestName: /** @type {HTMLInputElement} */ (getRequiredElement("giftGuestName")),
+  giftGuestPhone: /** @type {HTMLInputElement} */ (getRequiredElement("giftGuestPhone")),
+  giftAgreement: /** @type {HTMLInputElement} */ (getRequiredElement("giftAgreement")),
+  giftReservationStatus: getRequiredElement("giftReservationStatus"),
+
+  rsvpForm: /** @type {HTMLFormElement} */ (getRequiredElement("rsvpForm")),
+  rsvpStatus: getRequiredElement("rsvpStatus"),
+  rsvpDeadlineText: getRequiredElement("rsvpDeadlineText"),
+
+  photoOne: /** @type {HTMLImageElement} */ (getRequiredElement("photoOne")),
+  photoTwo: /** @type {HTMLImageElement} */ (getRequiredElement("photoTwo")),
+  photoThree: /** @type {HTMLImageElement} */ (getRequiredElement("photoThree")),
+};
+
+document.addEventListener("DOMContentLoaded", init);
+
+function init() {
+  applyConfig();
+  configureMusic();
+  bindEvents();
+  createPetals();
+  startCountdown();
+  setupRevealAnimations();
+  loadGifts();
+}
+
+function applyConfig() {
+  elements.rsvpDeadlineText.textContent = CONFIG.rsvpDeadline;
+
+  elements.photoOne.src = CONFIG.photos.one;
+  elements.hero.style.backgroundImage = `
+    linear-gradient(rgba(12, 11, 9, 0.68), rgba(12, 11, 9, 0.74)),
+    url("${CONFIG.photos.one}")
+  `;
+  elements.photoTwo.src = CONFIG.photos.two;
+  elements.photoThree.src = CONFIG.photos.three;
+}
+
+function bindEvents() {
+  elements.openInvitation.addEventListener("click", openInvitation);
+  elements.musicControl.addEventListener("click", toggleMusic);
+
+  document.querySelectorAll("[data-close-modal]").forEach((item) => {
+    item.addEventListener("click", closeGiftModal);
+  });
+
+  document.querySelectorAll("[data-close-confirm-modal]").forEach((item) => {
+    item.addEventListener("click", closeGiftConfirmModal);
+  });
+
+  elements.chooseGiftButton.addEventListener("click", openGiftConfirmation);
+  elements.giftReservationForm.addEventListener("submit", reserveSelectedGift);
+  elements.rsvpForm.addEventListener("submit", submitRsvp);
+
+  elements.giftGuestPhone.addEventListener("input", applyPhoneMask);
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    closeGiftModal();
+    closeGiftConfirmModal();
+  });
+}
+
+function openInvitation() {
+  elements.openingScreen.classList.add("is-opening");
+  elements.body.classList.remove("is-locked");
+  elements.invitation.setAttribute("aria-hidden", "false");
+
+  // A música começa somente depois deste clique, conforme exigido pelos navegadores.
+  void startMusic();
+
+  window.setTimeout(() => {
+    elements.openingScreen.hidden = true;
+  }, 950);
+}
+
+function configureMusic() {
+  const musicUrl = String(CONFIG.musicUrl || "").trim();
+
+  if (!musicUrl) {
+    elements.musicControl.hidden = true;
+    return;
+  }
+
+  elements.backgroundMusic.src = musicUrl;
+  elements.backgroundMusic.loop = true;
+  elements.backgroundMusic.volume = Math.min(
+    1,
+    Math.max(0, Number(CONFIG.musicVolume) || 0.45)
+  );
+
+  elements.backgroundMusic.addEventListener("play", () => updateMusicControl(true));
+  elements.backgroundMusic.addEventListener("pause", () => updateMusicControl(false));
+  elements.backgroundMusic.addEventListener("ended", () => updateMusicControl(false));
+}
+
+async function startMusic() {
+  if (!String(CONFIG.musicUrl || "").trim()) return;
+
+  elements.musicControl.hidden = false;
+
+  try {
+    await elements.backgroundMusic.play();
+  } catch (error) {
+    console.warn("O navegador aguardou um novo toque para iniciar a música.", error);
+    updateMusicControl(false);
+  }
+}
+
+async function toggleMusic() {
+  if (!String(CONFIG.musicUrl || "").trim()) return;
+
+  if (elements.backgroundMusic.paused) {
+    try {
+      await elements.backgroundMusic.play();
+    } catch (error) {
+      console.warn("Não foi possível iniciar a música.", error);
+      updateMusicControl(false);
+    }
+
+    return;
+  }
+
+  elements.backgroundMusic.pause();
+}
+
+function updateMusicControl(isPlaying) {
+  elements.musicControl.classList.toggle("is-playing", isPlaying);
+  elements.musicControl.classList.toggle("is-paused", !isPlaying);
+
+  const label = isPlaying ? "Pausar música" : "Continuar música";
+  elements.musicControl.setAttribute("aria-label", label);
+  elements.musicControl.title = label;
+}
+
+function createPetals() {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const amount = window.innerWidth <= 720 ? 15 : 24;
+
+  for (let index = 0; index < amount; index += 1) {
+    const petal = document.createElement("i");
+    petal.className = "petal";
+
+    const size = randomBetween(8, 18);
+    const left = randomBetween(0, 100);
+    const duration = randomBetween(11, 22);
+    const delay = randomBetween(-22, 0);
+    const drift = randomBetween(-90, 90);
+    const opacity = randomBetween(18, 50) / 100;
+
+    petal.style.setProperty("--size", `${size}px`);
+    petal.style.setProperty("--duration", `${duration}s`);
+    petal.style.setProperty("--delay", `${delay}s`);
+    petal.style.setProperty("--drift", `${drift}px`);
+    petal.style.setProperty("--opacity", String(opacity));
+    petal.style.left = `${left}%`;
+
+    elements.petalLayer.appendChild(petal);
+  }
+}
+
+function randomBetween(min, max) {
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
+function setupRevealAnimations() {
+  const revealElements = document.querySelectorAll(".reveal");
+
+  if (!("IntersectionObserver" in window)) {
+    revealElements.forEach((item) => item.classList.add("is-visible"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      });
+    },
+    {
+      threshold: 0.12,
+      rootMargin: "0px 0px -7% 0px",
+    }
+  );
+
+  revealElements.forEach((item) => observer.observe(item));
+}
+
+function startCountdown() {
+  const target = new Date(CONFIG.weddingDate).getTime();
+
+  function update() {
+    const distance = target - Date.now();
+
+    if (distance <= 0) {
+      elements.days.textContent = "000";
+      elements.hours.textContent = "00";
+      elements.minutes.textContent = "00";
+      elements.seconds.textContent = "00";
+      return;
+    }
+
+    const days = Math.floor(distance / 86_400_000);
+    const hours = Math.floor((distance % 86_400_000) / 3_600_000);
+    const minutes = Math.floor((distance % 3_600_000) / 60_000);
+    const seconds = Math.floor((distance % 60_000) / 1000);
+
+    elements.days.textContent = String(days).padStart(3, "0");
+    elements.hours.textContent = String(hours).padStart(2, "0");
+    elements.minutes.textContent = String(minutes).padStart(2, "0");
+    elements.seconds.textContent = String(seconds).padStart(2, "0");
+  }
+
+  update();
+  window.setInterval(update, 1000);
+}
+
+/* ==================================================
+   LISTA DE PRESENTES
+================================================== */
+
+async function loadGifts() {
+  setGiftStatus("Carregando a lista de presentes...");
+
+  try {
+    if (!CONFIG.apiUrl) {
+      state.gifts = structuredCloneSafe(CONFIG.demoGifts);
+      renderGifts();
+      setGiftStatus("Modo de demonstração: conecte o Google Planilhas para salvar reservas.");
+      return;
+    }
+
+    const url = new URL(CONFIG.apiUrl);
+    url.searchParams.set("action", "listGifts");
+    url.searchParams.set("_", Date.now().toString());
+
+    const response = await fetch(url.toString(), {
+      method: "GET",
+      redirect: "follow",
+    });
+
+    const data = await parseApiResponse(response);
+
+    if (!data.ok || !Array.isArray(data.gifts)) {
+      throw new Error(data.message || "Não foi possível carregar os presentes.");
+    }
+
+    state.gifts = data.gifts;
+    renderGifts();
+    setGiftStatus("");
+  } catch (error) {
+    console.error(error);
+    state.gifts = structuredCloneSafe(CONFIG.demoGifts);
+    renderGifts();
+    setGiftStatus(
+      "Não foi possível conectar à planilha. A lista de demonstração foi exibida."
+    );
+  }
+}
+
+function renderGifts() {
+  elements.giftGrid.innerHTML = "";
+
+  if (!state.gifts.length) {
+    elements.giftGrid.innerHTML = `
+      <p class="gift-empty">
+        A lista de presentes será disponibilizada em breve.
+      </p>
+    `;
+    return;
+  }
+
+  const fragment = document.createDocumentFragment();
+
+  state.gifts.forEach((gift) => {
+    const isReserved = gift.status === "reserved";
+    const card = document.createElement("article");
+
+    card.className = `gift-card reveal is-visible${isReserved ? " is-reserved" : ""}`;
+    card.dataset.giftId = gift.id;
+
+    card.innerHTML = `
+      <div class="gift-card__image">
+        <img
+          src="${escapeAttribute(gift.imageUrl || "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg==")}"
+          alt="${escapeAttribute(gift.name)}"
+          loading="lazy"
+          onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg=='"
+        />
+        ${
+          isReserved
+            ? '<span class="gift-card__badge">Já escolhido</span>'
+            : '<span class="gift-card__badge">Disponível</span>'
+        }
+      </div>
+
+      <div class="gift-card__body">
+        <h3>${escapeHtml(gift.name)}</h3>
+        <button
+          class="button ${
+            isReserved ? "button--outline" : "button--dark"
+          } gift-card__button"
+          type="button"
+          ${isReserved ? "disabled" : ""}
+        >
+          ${isReserved ? "Escolhido com carinho" : "Ver presente"}
+        </button>
+      </div>
+    `;
+
+    if (!isReserved) {
+      card.querySelector("button").addEventListener("click", () => openGiftModal(gift));
+    }
+
+    fragment.appendChild(card);
+  });
+
+  elements.giftGrid.appendChild(fragment);
+}
+
+function openGiftModal(gift) {
+  state.selectedGift = gift;
+
+  elements.modalGiftImage.src = gift.imageUrl || "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiB2aWV3Qm94PSIwIDAgMTIwMCAxMDAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSIxMDAwIiBmaWxsPSIjRTlERkQxIi8+CjxyZWN0IHg9IjQ1IiB5PSI0NSIgd2lkdGg9IjExMTAiIGhlaWdodD0iOTEwIiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHJlY3QgeD0iMzQwIiB5PSIzMzAiIHdpZHRoPSI1MjAiIGhlaWdodD0iMzYwIiBzdHJva2U9IiMxNzE1MTIiIHN0cm9rZS13aWR0aD0iMyIvPgo8cmVjdCB4PSIzMDUiIHk9IjI3OCIgd2lkdGg9IjU5MCIgaGVpZ2h0PSIxMTAiIHN0cm9rZT0iIzE3MTUxMiIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik02MDAgMjc4VjY5MCIgc3Ryb2tlPSIjQjY5Qjc0IiBzdHJva2Utd2lkdGg9IjEwIi8+CjxwYXRoIGQ9Ik00ODAgMjc4QzQyNSAyNDggNDIwIDE3MyA0NzggMTYwQzU0MiAxNDYgNTc3IDIyMCA2MDAgMjc4IiBzdHJva2U9IiNCNjlCNzQiIHN0cm9rZS13aWR0aD0iMTAiLz4KPHBhdGggZD0iTTcyMCAyNzhDNzc1IDI0OCA3ODAgMTczIDcyMiAxNjBDNjU4IDE0NiA2MjMgMjIwIDYwMCAyNzgiIHN0cm9rZT0iI0I2OUI3NCIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8dGV4dCB4PSI2MDAiIHk9IjgyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzE3MTUxMiIgZm9udC1mYW1pbHk9Ikdlb3JnaWEsIHNlcmlmIiBmb250LXNpemU9IjQ4Ij5JTUFHRU0gRE8gUFJFU0VOVEU8L3RleHQ+Cjwvc3ZnPg==";
+  elements.modalGiftImage.alt = gift.name;
+  elements.modalGiftName.textContent = gift.name;
+  elements.modalPurchaseLink.href = gift.purchaseUrl || "#";
+  elements.modalPurchaseLink.hidden = !gift.purchaseUrl;
+
+  elements.giftModal.classList.add("is-open");
+  elements.giftModal.setAttribute("aria-hidden", "false");
+  elements.body.classList.add("is-locked");
+}
+
+function closeGiftModal() {
+  elements.giftModal.classList.remove("is-open");
+  elements.giftModal.setAttribute("aria-hidden", "true");
+
+  if (!elements.giftConfirmModal.classList.contains("is-open")) {
+    elements.body.classList.remove("is-locked");
+  }
+}
+
+function openGiftConfirmation() {
+  closeGiftModal();
+
+  elements.giftReservationStatus.textContent = "";
+  elements.giftReservationStatus.classList.remove("is-error");
+
+  elements.giftConfirmModal.classList.add("is-open");
+  elements.giftConfirmModal.setAttribute("aria-hidden", "false");
+  elements.body.classList.add("is-locked");
+}
+
+function closeGiftConfirmModal() {
+  elements.giftConfirmModal.classList.remove("is-open");
+  elements.giftConfirmModal.setAttribute("aria-hidden", "true");
+  elements.body.classList.remove("is-locked");
+}
+
+async function reserveSelectedGift(event) {
+  event.preventDefault();
+
+  if (!state.selectedGift || state.isSubmitting) return;
+
+  const name = elements.giftGuestName.value.trim();
+  const phone = normalizePhone(elements.giftGuestPhone.value);
+  const agreed = elements.giftAgreement.checked;
+
+  if (name.length < 3) {
+    setReservationStatus("Digite seu nome completo.", true);
+    return;
+  }
+
+  if (phone.length < 10) {
+    setReservationStatus("Digite um número de WhatsApp válido.", true);
+    return;
+  }
+
+  if (!agreed) {
+    setReservationStatus("Confirme que entendeu as condições da reserva.", true);
+    return;
+  }
+
+  state.isSubmitting = true;
+  setReservationStatus("Reservando seu presente...");
+  toggleFormSubmit(elements.giftReservationForm, true);
+
+  try {
+    if (!CONFIG.apiUrl) {
+      await sleep(700);
+
+      state.gifts = state.gifts.map((gift) =>
+        gift.id === state.selectedGift.id
+          ? { ...gift, status: "reserved" }
+          : gift
+      );
+
+      renderGifts();
+      setReservationStatus(
+        "Presente reservado no modo de demonstração. Conecte a planilha para salvar de verdade."
+      );
+
+      window.setTimeout(() => {
+        elements.giftReservationForm.reset();
+        closeGiftConfirmModal();
+      }, 1900);
+
+      return;
+    }
+
+    const data = await apiPost({
+      action: "reserveGift",
+      giftId: state.selectedGift.id,
+      name,
+      phone,
+    });
+
+    if (!data.ok) {
+      if (data.code === "GIFT_ALREADY_RESERVED") {
+        await loadGifts();
+      }
+
+      throw new Error(data.message || "Não foi possível reservar o presente.");
+    }
+
+    state.gifts = state.gifts.map((gift) =>
+      gift.id === state.selectedGift.id
+        ? { ...gift, status: "reserved" }
+        : gift
+    );
+
+    renderGifts();
+    setReservationStatus(
+      "Prontinho! Este presente foi reservado com carinho em seu nome."
+    );
+
+    window.setTimeout(() => {
+      elements.giftReservationForm.reset();
+      closeGiftConfirmModal();
+    }, 1800);
+  } catch (error) {
+    console.error(error);
+    setReservationStatus(error.message, true);
+  } finally {
+    state.isSubmitting = false;
+    toggleFormSubmit(elements.giftReservationForm, false);
+  }
+}
+
+/* ==================================================
+   CONFIRMAÇÃO DE PRESENÇA
+================================================== */
+
+function submitRsvp(event) {
+  event.preventDefault();
+
+  clearRsvpErrors();
+
+  const formData = new FormData(elements.rsvpForm);
+  const names = String(formData.get("name") || "").trim();
+  const message = String(formData.get("message") || "").trim();
+  const brideWhatsapp = normalizePhone(CONFIG.rsvpWhatsapp);
+
+  if (names.length < 3) {
+    showFieldError(
+      "guestName",
+      "Escreva o nome de quem irá comparecer."
+    );
+    setRsvpStatus("Confira o campo destacado.", true);
+    return;
+  }
+
+  if (brideWhatsapp.length < 12) {
+    setRsvpStatus(
+      "Adicione o número da noiva em CONFIG.rsvpWhatsapp antes de publicar o convite.",
+      true
+    );
+    return;
+  }
+
+  const whatsappMessage = [
+    "Olá! 🤍",
+    "",
+    "Estou confirmando presença no casamento de Lívia e Matheus.",
+    "",
+    "Pessoas que irão comparecer:",
+    names,
+    "",
+    "Data: 07 de setembro de 2026",
+    "Horário: 10h",
+    "Local: Casa Helenya",
+    message ? "" : null,
+    message ? "Mensagem aos noivos:" : null,
+    message || null,
+  ]
+    .filter((line) => line !== null)
+    .join("\n");
+
+  const whatsappUrl =
+    `https://wa.me/${brideWhatsapp}?text=${encodeURIComponent(whatsappMessage)}`;
+
+  setRsvpStatus(
+    "Abrindo o WhatsApp com a confirmação pronta para enviar..."
+  );
+
+  const whatsappWindow = window.open(
+    whatsappUrl,
+    "_blank",
+    "noopener,noreferrer"
+  );
+
+  // Caso o navegador bloqueie a nova aba, abre na própria página.
+  if (!whatsappWindow) {
+    window.location.href = whatsappUrl;
+  }
+}
+
+/* ==================================================
+   API / UTILITÁRIOS
+================================================== */
+
+async function apiPost(payload) {
+  const response = await fetch(CONFIG.apiUrl, {
+    method: "POST",
+    redirect: "follow",
+    headers: {
+      // text/plain evita o preflight CORS do navegador com o Apps Script.
+      "Content-Type": "text/plain;charset=utf-8",
+    },
+    body: JSON.stringify(payload),
+  });
+
+  return parseApiResponse(response);
+}
+
+async function parseApiResponse(response) {
+  const text = await response.text();
+
+  try {
+    return JSON.parse(text);
+  } catch {
+    throw new Error("A resposta do servidor não está no formato esperado.");
+  }
+}
+
+function toggleFormSubmit(form, disabled) {
+  const button = form.querySelector('button[type="submit"]');
+  if (button) button.disabled = disabled;
+}
+
+function setGiftStatus(message) {
+  elements.giftStatus.textContent = message;
+}
+
+function setReservationStatus(message, isError = false) {
+  elements.giftReservationStatus.textContent = message;
+  elements.giftReservationStatus.classList.toggle("is-error", isError);
+}
+
+function setRsvpStatus(message, isError = false) {
+  elements.rsvpStatus.textContent = message;
+  elements.rsvpStatus.classList.toggle("is-error", isError);
+}
+
+function showFieldError(fieldId, message) {
+  const field = document.getElementById(fieldId);
+  const wrapper = field.closest(".field");
+  const error = wrapper.querySelector(".field-error");
+
+  field.classList.add("is-invalid");
+  if (error) error.textContent = message;
+}
+
+function clearRsvpErrors() {
+  elements.rsvpForm.querySelectorAll(".is-invalid").forEach((field) => {
+    field.classList.remove("is-invalid");
+  });
+
+  elements.rsvpForm.querySelectorAll(".field-error").forEach((error) => {
+    error.textContent = "";
+  });
+
+  setRsvpStatus("");
+}
+
+function applyPhoneMask(event) {
+  const digits = normalizePhone(event.target.value).slice(0, 11);
+
+  if (digits.length <= 10) {
+    event.target.value = digits
+      .replace(/^(\d{2})(\d)/, "($1) $2")
+      .replace(/(\d{4})(\d)/, "$1-$2");
+    return;
+  }
+
+  event.target.value = digits
+    .replace(/^(\d{2})(\d)/, "($1) $2")
+    .replace(/(\d{5})(\d)/, "$1-$2");
+}
+
+function normalizePhone(value) {
+  return String(value || "").replace(/\D/g, "");
+}
+
+function escapeHtml(value) {
+  return String(value || "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+function escapeAttribute(value) {
+  return escapeHtml(value);
+}
+
+function structuredCloneSafe(value) {
+  if (typeof structuredClone === "function") {
+    return structuredClone(value);
+  }
+
+  return JSON.parse(JSON.stringify(value));
+}
+
+function sleep(milliseconds) {
+  return new Promise((resolve) => window.setTimeout(resolve, milliseconds));
+}
+
+  </script>
+
+  <!--
+    BACK-END GOOGLE APPS SCRIPT
+    Copie o conteúdo do bloco abaixo para Extensões > Apps Script na Planilha Google.
+    Ele fica guardado aqui apenas para que todo o projeto esteja em um único arquivo.
+  -->
+  <script type="text/plain" id="codigo-apps-script">
+// @ts-nocheck
+/**
+ * BACK-END DO CONVITE — GOOGLE APPS SCRIPT
+ * ==========================================================
+ * Este arquivo transforma uma Planilha Google em banco de dados
+ * para confirmações de presença e reservas de presentes.
+ *
+ * PASSOS:
+ * 1. Crie uma Planilha Google vazia.
+ * 2. Extensões > Apps Script.
+ * 3. Apague o conteúdo padrão e cole este arquivo.
+ * 4. Execute setupWeddingSheets() uma única vez.
+ * 5. Implante como "Aplicativo da Web".
+ * 6. Acesso: "Qualquer pessoa".
+ * 7. Copie a URL /exec e cole em CONFIG.apiUrl neste próprio arquivo HTML.
+ */
+
+const SHEETS = {
+  GIFTS: "Presentes",
+  RSVP: "Confirmacoes",
+};
+
+function doGet(e) {
+  try {
+    const action = String((e && e.parameter && e.parameter.action) || "");
+
+    if (action === "listGifts") {
+      return jsonResponse_({
+        ok: true,
+        gifts: getGifts_(),
+      });
+    }
+
+    return jsonResponse_({
+      ok: true,
+      message: "API do convite de Lívia e Matheus online.",
+    });
+  } catch (error) {
+    return jsonResponse_({
+      ok: false,
+      message: error.message || "Erro inesperado.",
+    });
+  }
+}
+
+function doPost(e) {
+  try {
+    const payload = JSON.parse((e && e.postData && e.postData.contents) || "{}");
+    const action = String(payload.action || "");
+
+    if (action === "rsvp") {
+      return jsonResponse_(registerRsvp_(payload));
+    }
+
+    if (action === "reserveGift") {
+      return jsonResponse_(reserveGift_(payload));
+    }
+
+    return jsonResponse_({
+      ok: false,
+      code: "UNKNOWN_ACTION",
+      message: "Ação não reconhecida.",
+    });
+  } catch (error) {
+    return jsonResponse_({
+      ok: false,
+      code: "SERVER_ERROR",
+      message: error.message || "Erro inesperado.",
+    });
+  }
+}
+
+/**
+ * Rode esta função uma única vez para criar e organizar as abas.
+ */
+function setupWeddingSheets() {
+  const spreadsheet = SpreadsheetApp.getActiveSpreadsheet();
+
+  const giftsSheet = getOrCreateSheet_(spreadsheet, SHEETS.GIFTS);
+  const rsvpSheet = getOrCreateSheet_(spreadsheet, SHEETS.RSVP);
+
+  setupGiftsSheet_(giftsSheet);
+  setupRsvpSheet_(rsvpSheet);
+
+  SpreadsheetApp.getUi().alert(
+    "Tudo pronto! As abas Presentes e Confirmacoes foram configuradas."
+  );
+}
+
+function setupGiftsSheet_(sheet) {
+  const headers = [
+    "id",
+    "nome",
+    "descricao",
+    "imagemUrl",
+    "linkCompra",
+    "status",
+    "reservadoPor",
+    "telefone",
+    "reservadoEm",
+  ];
+
+  sheet.getRange(1, 1, 1, headers.length).setValues([headers]);
+  sheet.setFrozenRows(1);
+
+  const demoRows = [
+    [
+      "presente-001",
+      "Jogo de panelas",
+      "Um conjunto especial para acompanhar nossas primeiras receitas no novo lar.",
+      "",
+      "https://exemplo.com/produto-1",
+      "available",
+      "",
+      "",
+      "",
+    ],
+    [
+      "presente-002",
+      "Jogo de cama",
+      "Conforto e carinho para deixar nosso cantinho ainda mais acolhedor.",
+      "",
+      "https://exemplo.com/produto-2",
+      "available",
+      "",
+      "",
+      "",
+    ],
+  ];
+
+  if (sheet.getLastRow() < 2) {
+    sheet.getRange(2, 1, demoRows.length, headers.length).setValues(demoRows);
+  }
+
+  sheet.autoResizeColumns(1, headers.length);
+  sheet.setColumnWidth(3, 420);
+  sheet.setColumnWidth(4, 280);
+  sheet.setColumnWidth(5, 280);
+}
+
+function setupRsvpSheet_(sheet) {
+  const headers = [
+    "nome",
+    "telefone",
+    "quantidadePessoas",
+    "mensagem",
+    "confirmadoEm",
+  ];
+
+  sheet.getRange(1, 1, 1, headers.length).setValues([headers]);
+  sheet.setFrozenRows(1);
+  sheet.autoResizeColumns(1, headers.length);
+  sheet.setColumnWidth(4, 420);
+}
+
+function getGifts_() {
+  const sheet = getRequiredSheet_(SHEETS.GIFTS);
+  const lastRow = sheet.getLastRow();
+
+  if (lastRow < 2) return [];
+
+  const rows = sheet.getRange(2, 1, lastRow - 1, 9).getDisplayValues();
+
+  return rows
+    .filter(function (row) {
+      return row[0] && row[1];
+    })
+    .map(function (row) {
+      return {
+        id: row[0],
+        name: row[1],
+        description: row[2],
+        imageUrl: row[3],
+        purchaseUrl: row[4],
+        status: row[5] === "reserved" ? "reserved" : "available",
+      };
+    });
+}
+
+function registerRsvp_(payload) {
+  const name = sanitizeText_(payload.name, 120);
+  const phone = normalizePhone_(payload.phone);
+  const guestCount = Math.max(1, Math.min(Number(payload.guestCount || 1), 20));
+  const message = sanitizeText_(payload.message, 1000);
+
+  if (name.length < 3) {
+    return {
+      ok: false,
+      code: "INVALID_NAME",
+      message: "Informe o nome completo.",
+    };
+  }
+
+  if (phone.length < 10) {
+    return {
+      ok: false,
+      code: "INVALID_PHONE",
+      message: "Informe um WhatsApp válido.",
+    };
+  }
+
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+
+  try {
+    const sheet = getRequiredSheet_(SHEETS.RSVP);
+    const lastRow = sheet.getLastRow();
+
+    if (lastRow >= 2) {
+      const existingPhones = sheet
+        .getRange(2, 2, lastRow - 1, 1)
+        .getDisplayValues()
+        .flat()
+        .map(normalizePhone_);
+
+      if (existingPhones.includes(phone)) {
+        return {
+          ok: true,
+          code: "ALREADY_CONFIRMED",
+          message: "Esta presença já foi confirmada.",
+        };
+      }
+    }
+
+    sheet.appendRow([name, phone, guestCount, message, new Date()]);
+
+    return {
+      ok: true,
+      code: "RSVP_CREATED",
+      message: "Presença confirmada com sucesso.",
+    };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function reserveGift_(payload) {
+  const giftId = sanitizeText_(payload.giftId, 100);
+  const name = sanitizeText_(payload.name, 120);
+  const phone = normalizePhone_(payload.phone);
+
+  if (!giftId) {
+    return {
+      ok: false,
+      code: "INVALID_GIFT",
+      message: "Presente não identificado.",
+    };
+  }
+
+  if (name.length < 3) {
+    return {
+      ok: false,
+      code: "INVALID_NAME",
+      message: "Informe o nome completo.",
+    };
+  }
+
+  if (phone.length < 10) {
+    return {
+      ok: false,
+      code: "INVALID_PHONE",
+      message: "Informe um WhatsApp válido.",
+    };
+  }
+
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+
+  try {
+    const sheet = getRequiredSheet_(SHEETS.GIFTS);
+    const lastRow = sheet.getLastRow();
+
+    if (lastRow < 2) {
+      return {
+        ok: false,
+        code: "GIFT_NOT_FOUND",
+        message: "Este presente não foi encontrado.",
+      };
+    }
+
+    const values = sheet.getRange(2, 1, lastRow - 1, 9).getValues();
+
+    for (let index = 0; index < values.length; index += 1) {
+      const row = values[index];
+      const currentId = String(row[0] || "");
+      const currentStatus = String(row[5] || "available");
+      const sheetRow = index + 2;
+
+      if (currentId !== giftId) continue;
+
+      if (currentStatus === "reserved") {
+        return {
+          ok: false,
+          code: "GIFT_ALREADY_RESERVED",
+          message:
+            "Este presente acabou de ser escolhido por outra pessoa. Escolha outro item da lista.",
+        };
+      }
+
+      sheet.getRange(sheetRow, 6, 1, 4).setValues([
+        ["reserved", name, phone, new Date()],
+      ]);
+
+      SpreadsheetApp.flush();
+
+      return {
+        ok: true,
+        code: "GIFT_RESERVED",
+        message: "Presente reservado com sucesso.",
+      };
+    }
+
+    return {
+      ok: false,
+      code: "GIFT_NOT_FOUND",
+      message: "Este presente não foi encontrado.",
+    };
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function getOrCreateSheet_(spreadsheet, name) {
+  return spreadsheet.getSheetByName(name) || spreadsheet.insertSheet(name);
+}
+
+function getRequiredSheet_(name) {
+  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(name);
+
+  if (!sheet) {
+    throw new Error(
+      'A aba "' + name + '" não existe. Execute setupWeddingSheets() primeiro.'
+    );
+  }
+
+  return sheet;
+}
+
+function sanitizeText_(value, maxLength) {
+  return String(value || "")
+    .trim()
+    .replace(/[<>]/g, "")
+    .slice(0, maxLength);
+}
+
+function normalizePhone_(value) {
+  return String(value || "").replace(/\D/g, "");
+}
+
+function jsonResponse_(payload) {
+  return ContentService.createTextOutput(JSON.stringify(payload)).setMimeType(
+    ContentService.MimeType.JSON
+  );
+}
+
+  </script>
+</body>
+</html>
